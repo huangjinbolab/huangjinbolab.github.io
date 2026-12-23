@@ -24,6 +24,10 @@ sections:
         bio: >-
           Dr. Zhang received his PhD degree from Huazhong Agricultural University. During his doctoral studies, his research mainly focused on gut microbial metabolism and the mechanisms underlying host microbe interactions. Currently, he is engaged in developing synthetic biology reprogrammed engineered cells to achieve targeted metabolic intervention in the tumor microenvironment. He investigates the therapeutic efficacy of these cells in tumor models, conducts relevant functional validations, and explores the application potential of such tools in cancer therapy.
         photo: "/images/team/zhang-li.png"
+      - name: Aixuan Li
+        bio: >-
+          Dr. Li Aixuan graduated with a PhD in Biomedical Sciences from The Chinese University of Hong Kong. During her doctoral studies, she focused primarily on pulmonary inflammation research, with an emphasis on elucidating cytokine regulatory mechanisms in allergic asthma and acute lung injury. Her current research focuses on the development of engineered glial cells and their applications in neuroinflammation.
+        photo: "/images/team/li-aixuan.jpg"
   - id: staff
     title: Research Assistant / Technician
     weight: 2
